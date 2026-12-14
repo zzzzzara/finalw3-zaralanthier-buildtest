@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo-B9qiPni3.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accueil</title>
+    <html lang="fr"></html>
+    <script type="module" crossorigin src="./assets/main-BoWYhDto.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-Zibb4v6w.css">
+  </head>
+
+  <body>
+
+    <header>
+      <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                aria-label="Menu"
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul
+              tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            >
+              <li>
+                <a
+                  href="./index.html"
+                  class="bouton border-b-4 border-[#5A1E4A] font-bold"
+                  >Accueil</a
+                >
+              </li>
+              <li><a href="./jeu.html" class="bouton">Jeux</a></li>
+              <li><a href="./contact.html" class="bouton">Contact</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-ghost text-xl">À Temps!</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li>
+              <a
+                href="./index.html"
+                class="bouton border-1 border-b-4 border-[#5A1E4A] font-bold"
+                >Accueil</a
+              >
+            </li>
+            <li><a href="./jeu.html" class="bouton">Jeux</a></li>
+            <li><a href="./contact.html" class="bouton">Contact</a></li>
+          </ul>
+        </div>
+        <div class="navbar-end">
+          <label class="flex cursor-pointer gap-2">
+            <span>Clair</span>
+            <input
+              id="theme"
+              type="checkbox"
+              value="synthwave"
+              class="toggle theme-controller"
+            />
+            <span>Sombre</span>
+          </label>
+
+          <label class="swap cursor-pointer">
+            <input
+              id="bouton-musique"
+              type="checkbox"
+              aria-label="Activer ou couper la musique"
+            />
+
+            <svg
+              class="swap-on size-12 fill-current"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z"
+              />
+            </svg>
+
+            <svg
+              class="swap-off size-12 fill-current"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z"
+              />
+            </svg>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="accueil"></div>
+      <main class="grow">
+        <main class="grow">
+          <!-- ========== SECTION 1 : HERO ========== -->
+          <section class="bg-[#FFE9F2] pb-20 pt-6">
+            <div class="mx-auto max-w-6xl px-8">
+              <div class="mb-12 text-3xl">À Temps</div>
+
+              <div class="flex flex-wrap items-center gap-12">
+                <div class="grow basis-96">
+                  <span
+                    class="mb-5 inline-block rounded-full border-4 border-[#5A1E4A] bg-[#FF5C9E] px-5 py-1 text-lg"
+                    >Jeu de magasinage chronométré</span
+                  >
+                  <h1 class="mb-5 text-5xl leading-[1.02] sm:text-7xl">
+                    Chaque seconde compte!
+                  </h1>
+
+                  <p class="texte-anime mb-8 max-w-lg text-2xl">
+                    Trois situations, une ville à explorer et un chrono qui ne
+                    pardonne pas. Saurez-vous dénicher les bons articles à
+                    temps?
+                  </p>
+
+                  <div class="flex flex-wrap gap-4">
+                    <a
+                      id="bouton-son"
+                      href="jeu.html"
+                      class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FF8DBA] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
+                      >Le jeu</a
+                    >
+                    <a
+                      id="bouton-son"
+                      href="#lancement"
+                      class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FFF6E3] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
+                      >Voir le lancement</a
+                    >
+                  </div>
+                </div>
+
+                <div class="flex">
+                  <img
+                    id="hero-image"
+                    src="./assets/logo-B9qiPni3.png"
+                    alt="Mon image"
+                    class="max-w-md"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ========== SECTION 2 : LANCEMENT ========== -->
+          <section id="lancement" class="py-24">
+            <div class="mx-auto max-w-6xl px-8">
+              <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">Lancement</h2>
+              <p class="mb-10 max-w-3xl">
+                <!-- À AJOUTER : phrase d'introduction (facultative) -->
+              </p>
+
+              <!-- Date de sortie + Plateformes -->
+              <div
+                class="grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
+              >
+                <article
+                  class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+                >
+                  <span
+                    class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                    >Date de sortie</span
+                  >
+                  <p class="text-4xl leading-tight">2026/12/10</p>
+                </article>
+
+                <article
+                  class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+                >
+                  <span
+                    class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                    >Plateformes</span
+                  >
+                  <div>
+                    <span
+                      class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
+                      >Itch io</span
+                    >
+
+                    <span
+                      class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
+                      >Unity</span
+                    >
+                  </div>
+                </article>
+              </div>
+
+              <!-- Widget itch.io -->
+              <article
+                class="mt-6 rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+              >
+                <span
+                  class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                  >Sur itch.io</span
+                >
+                <iframe
+                  width="552"
+                  frameborder="0"
+                  height="167"
+                  src="https://itch.io/embed/5511453"
+                  ><a href="https://zzzzzara.itch.io/temps"
+                    >À temps by zzzzzara</a
+                  >
+                  >
+                  <a href="#">À Temps sur itch.io</a>
+                </iframe>
+              </article>
+            </div>
+          </section>
+        </main>
+      </main>
+    </main>
+
+    <footer>
+      <footer
+        class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10"
+      >
+        <nav>
+          <p>Projet étudiant réalisé par Zara Lanthier.</p>
+          <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+          <p>Non affilié aux titulaires des droits.</p>
+        </nav>
+      </footer>
+    </footer>
+  </body>
+</html>
